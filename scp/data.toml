@@ -194,6 +194,12 @@ title = "Secure, Contain, __//Protect//__"
 slug = "scp-l953"
 snippet = "**Object Class:** Keter"
 
+[[articles]]
+name = "SCP-9514"
+title = "Ineffective Containment"
+slug = "scp-9514"
+snippet = "All individuals found to be infected with SCP-9514-A are to be terminated. Such individuals may be consumed for subsistence, if desired."
+
 # Tales
 [[articles]]
 type = "tale"
