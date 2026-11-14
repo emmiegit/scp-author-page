@@ -57,24 +57,6 @@ contest = ["scp5000contesthub", "5k-Con"]
 snippet = "During this time, surveillance satellites, Site-07 communications, intelligence processing, and IntSCPFN file sync were inoperable. The full extent and nature of the anomaly are presently unknown."
 
 [[articles]]
-name = "SCP-5633"
-title = "This Will Require A Great Amount of Blood"
-co-authors = [
-    "Rex Atlas",
-    "Captain Kirby",
-    "JackalRelated",
-    "magna2s",
-    "Modulum",
-    "Rounderhouse",
-    "Sterbai",
-    "Tufto",
-    "Uncle Nicolini",
-    "Woedenaz",
-    "Yossipossi",
-]
-snippet = "SCP-5633 is a large humanoid body located approximately 50m underground. The inside of SCP-5633 consists of enlarged veins, and steel scaffolding. The veins contain liquid that is both red and black in coloration, and highly viscous. Pipes extracting liquid from SCP-5633's veins are located along its arms, legs and back."
-
-[[articles]]
 name = "SCP-5510"
 title = "Universal Remote"
 snippet = "Your session will expire after 118 seconds of inactivity."
