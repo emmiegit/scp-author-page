@@ -182,6 +182,12 @@ title = "Ineffective Containment"
 slug = "scp-9514"
 snippet = "All individuals found to be infected with SCP-9514-A are to be terminated. Such individuals may be consumed for subsistence, if desired."
 
+[[articles]]
+name = "SCP-4855-EX"
+title = "Cognitively Resistant"
+slug = "scp-4855-ex"
+snippet = "When cognitohazard cleanup crews arrived, they expected to find the village devoid of living humans, but found SCP-4855-EX in his house watching television."
+
 # Tales
 [[articles]]
 type = "tale"
